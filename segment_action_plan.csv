@@ -1,0 +1,11 @@
+Segment,Priority,Customers,Cust_%,Rev_%,Avg_Monetary,Goal,Channel,KPI
+Champions,🔴 High,1482.0,25.2,69.2,8113.6,Retain and leverage as advocates,"Email, personalised direct mail","Referral rate, repeat purchase rate, avg order value"
+Loyal Customers,🔴 High,1221.0,20.8,14.4,2055.7,Grow basket size and deepen relationship,"Email, app push","Avg monetary per order, loyalty tier progression"
+Potential Loyalists,🔴 High,660.0,11.2,3.1,819.6,Convert to Loyal Customers,"Email, retargeting ads",Purchase frequency uplift within 90 days
+Can't Lose Them,🔴 High,353.0,6.0,6.3,3089.8,Win back high-value lapsed customers,"Direct phone, personalised email, direct mail",Reactivation rate within 60 days
+Need Attention,🟠 Medium,318.0,5.4,0.9,498.9,Prevent downgrade to At Risk,"Email, SMS",Recency improvement (days since last order)
+New Customers,🟠 Medium,168.0,2.9,0.3,331.5,Drive second purchase within 30 days,"Email automation, app push",30-day repeat purchase rate
+Promising,🟠 Medium,,,,,Increase purchase frequency,"Email, social retargeting",Frequency uplift within 60 days
+At Risk,🟠 Medium-High,471.0,8.0,2.9,1058.8,Re-engage before they churn permanently,"Email (3-step sequence), retargeting","Email open rate, reactivation rate within 90 days"
+About to Sleep,🟡 Low-Medium,303.0,5.2,0.6,355.8,Low-cost re-engagement before full churn,Email only (low cost),"Click-through rate, conversion rate"
+Lost,🟢 Low,902.0,15.3,2.2,430.1,Minimal spend; suppress or sunset,Email (single touch),Reactivation rate; otherwise move to suppression list

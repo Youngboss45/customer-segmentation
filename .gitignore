@@ -1,0 +1,17 @@
+# Large data files — download from UCI (link in README)
+online_retail_II.xlsx
+online_retail_clean.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
